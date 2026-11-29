@@ -63,3 +63,12 @@ if len(Hasło)==11 and "!" in Hasło:
     print("Hasło jest poprawne")
 else:
     print("Hasło jest nie poprawne")
+
+#zad 8
+text = "Studiuję-informatykę"
+print(text[0:3])
+print(text[-2:])
+#zad 9
+tekst = input("Podaj tekst ")
+x = tekst.swapcase()
+print(x)
