@@ -1,4 +1,3 @@
-from time import struct_time
 
 import pandas as pd
 
