@@ -18,13 +18,13 @@ lista = list(range(1,50))
 print(f"Wylosowane liczby to: {random.sample(lista,6)}")
 
 #zad6
-# sekundy = int(input("podaj liczbę sekund: "))
-#
-# while sekundy > 0 :
-#     print(f"Pozostalo: {sekundy}")
-#     time.sleep(1)
-#     sekundy -= 1
-# print("Koniec czasu")
+sekundy = int(input("podaj liczbę sekund: "))
+
+while sekundy > 0 :
+    print(f"Pozostalo: {sekundy}")
+    time.sleep(1)
+    sekundy -= 1
+print("Koniec czasu")
 
 #zad 7
 
