@@ -43,7 +43,7 @@ zostalo = (kolokwium - dzisiaj).days
 
 print(f"dziisaj jest {data(dzisiaj)}")
 print(f"Ostatnie laboratoria odbyły sie: {data(ostatni_lab)},mineło od nich {ile} dni")
-print(f"Kolowium odbędzie się: {kolokwium},pozostało {zostalo} dni ")
+print(f"Kolowium odbędzie się: {data(kolokwium)},pozostało {zostalo} dni ")
 
 #zad 8
 slowa = ("for","print","break","done","bad")
